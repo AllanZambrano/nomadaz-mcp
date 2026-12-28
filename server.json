@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.thenomadaz/mcp",
+  "title": "NomadAZ Jobs",
+  "description": "Search remote jobs open to people in Latin America, with published salaries and who is hiring",
+  "websiteUrl": "https://jobs.thenomadaz.com",
+  "repository": { "url": "https://github.com/AllanZambrano/nomadaz-mcp", "source": "github" },
+  "version": "1.1.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.thenomadaz.com/mcp" }]
+}

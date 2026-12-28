@@ -1,0 +1,8 @@
+{
+  "name": "nomadaz",
+  "description": "NomadAZ plugins",
+  "owner": { "name": "NomadAZ LLC" },
+  "plugins": [
+    { "name": "nomadaz", "source": "./", "description": "Search remote jobs open to people in Latin America" }
+  ]
+}

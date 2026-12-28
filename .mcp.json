@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "nomadaz": { "type": "http", "url": "https://mcp.thenomadaz.com/mcp" }
+  }
+}
