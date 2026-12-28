@@ -6,12 +6,12 @@ Search remote jobs open to people in Latin America from Claude, ChatGPT, Cursor 
 
 **Server address:** `https://mcp.thenomadaz.com/mcp` (Streamable HTTP)
 
-Free, read-only, no account and no API key.
+Free, no account and no API key. It reads public job postings and cannot change anything of yours.
 
 ## What you can ask
 
 - "Find remote customer support jobs I can do from Colombia."
-- "Show me senior jobs that publish the salary."
+- "Show me the newest sales jobs that pay at least US$2,000 a month."
 - "Which design jobs from this week don't ask for English?"
 - "Are these three jobs I saved still open?"
 - "What do remote marketing jobs pay, and who is hiring?"
@@ -77,11 +77,23 @@ Use the same address, with no sign-in and no extra headers.
 
 | Tool | What it does |
 |---|---|
-| `search_jobs` | Searches jobs by words, area, country, seniority, English level, contract, published salary and date |
+| `search_jobs` | Searches jobs by words, area, country, seniority, English level, contract, minimum salary and date, by relevance or newest first |
 | `get_job` | Reads one job, what it asks for, whether it is still open, and similar jobs |
 | `check_jobs` | Tells whether up to 10 saved NomadAZ jobs are still open |
 | `salary_ranges` | Shows the median and usual range of published salaries by area, in USD per year |
 | `companies_hiring` | Lists the 20 companies with the most open jobs |
+| `report_problem` | Lets your AI tell us what these tools could not do. It picks from fixed lists and sends no text |
+
+## Ready-made prompts
+
+Apps that support MCP prompts also offer:
+
+| Prompt | What you get |
+|---|---|
+| `find_jobs` | The 5 jobs that fit you best, and which one to apply to first |
+| `compare_salaries` | What employers publish for a role, and where your offer falls |
+| `research_company` | What a company's postings say about pay, English, hours and contract |
+| `weekly_brief` | The new jobs of the last 7 days. Paste it in a scheduled task to get it every week |
 
 ## Where the jobs come from
 
@@ -92,7 +104,7 @@ Companies' and agencies' own job pages, [We Work Remotely](https://weworkremotel
 - It cannot apply for you, save jobs or see a NomadAZ account.
 - Country filters cover Latin America only.
 - Each search shows up to 50 jobs, 10 at a time.
-- Salaries appear only when the employer published them.
+- Salaries appear only when the employer published them, and most do not. A minimum salary hides the jobs that publish none.
 - Paid job ads are never shown.
 
 ## Privacy

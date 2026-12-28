@@ -1,7 +1,7 @@
 {
   "name": "nomadaz",
   "displayName": "NomadAZ Jobs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Search remote jobs open to people in Latin America, check whether saved jobs are still open, and compare published salaries. No account needed.",
   "author": { "name": "NomadAZ LLC", "url": "https://thenomadaz.com" },
   "homepage": "https://jobs.thenomadaz.com",
